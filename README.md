@@ -185,18 +185,3 @@ src/
 docs/             hướng dẫn sử dụng
 ```
 
-## Ủng hộ tác giả
-
-Tool này miễn phí. Nếu nó giúp bạn tiết kiệm thời gian, bạn có thể mời mình một ly cà phê qua VietQR. Quét bằng app ngân hàng bất kỳ:
-
-<img src="docs/images/donate-techcombank-qr.png" alt="Mã VietQR ủng hộ qua Techcombank" width="280" />
-
-Cảm ơn bạn. Mọi ủng hộ đều được dùng để tiếp tục phát triển tool.
-
-## Cộng đồng
-
-Tham gia nhóm học AI **Cộng đồng AZ Builder** để trao đổi về cách dùng AI làm nội dung:
-
-[facebook.com/groups/1078217401795712](https://web.facebook.com/groups/1078217401795712)
-#   S t o r y A I _ T o o l  
- 
